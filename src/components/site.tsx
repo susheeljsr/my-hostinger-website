@@ -270,7 +270,7 @@ const TRAINING: Paper[] = [
     title: "Qualified Independent Director",
     meta: "Indian Institute of Corporate Affairs · 1 December 2026",
     detail:
-      "Successfully qualified the Online Proficiency Self-Assessment Test for the Independent Director’s Databank, under the aegis of the Ministry of Corporate Affairs. Registration IDDB-NR-202603-088622. Signed by Gyaneshwar Kumar Singh, DG & CEO, IICA.",
+      "Successfully qualified the Online Proficiency Self-Assessment Test for the Independent Director’s Databank, under the aegis of the Ministry of Corporate Affairs. Registration IDDB-NR-202603-088622.",
     file: "/certificates/iica-independent-director-proficiency.pdf",
   },
   {
