@@ -7,7 +7,7 @@ const NAV = [
   { to: "/", label: "Home" },
   { to: "/expertise", label: "Expertise" },
   { to: "/experience", label: "Experience" },
-  { to: "/training", label: "Training" },
+  { to: "/training", label: "Certifications" },
   { to: "/recognition", label: "Recognition" },
   { to: "/contact", label: "Contact" },
 ] as const;
@@ -28,8 +28,8 @@ const PAGES = [
   {
     to: "/training",
     index: "04",
-    label: "Training",
-    copy: "UGC-NET, the new labour codes, VVGNLI, XLRI, NPTI, IIT Kharagpur and the certificates on file.",
+    label: "Certifications",
+    copy: "IICA Independent Director proficiency, UGC-NET, labour codes, VVGNLI, XLRI, NPTI and the certificates on file.",
   },
   {
     to: "/recognition",
@@ -112,6 +112,42 @@ const PRACTICES = [
     title: "HR Systems",
     copy: "SAP HCM, biometric attendance, dashboards and contractor MIS used for decisions, not decoration.",
   },
+  {
+    title: "Corporate Governance",
+    copy: "How a company is directed and overseen — duties of the board, disclosure, and the separation of oversight from day-to-day management.",
+  },
+  {
+    title: "Independent Directorship",
+    copy: "Board service as a Qualified Independent Director, independent of management, after the IICA proficiency examination.",
+  },
+  {
+    title: "Board Governance",
+    copy: "Agendas, committees, minutes and the information a board needs before it decides.",
+  },
+  {
+    title: "Regulatory Compliance",
+    copy: "Licences, filings and the statutory conditions a company must keep current with regulators and authorities.",
+  },
+  {
+    title: "Corporate Law",
+    copy: "Company law where it meets employment, contracts, and the duties of directors and officers.",
+  },
+  {
+    title: "Risk Oversight",
+    copy: "People, compliance and operating risk brought to management and the board early enough to act.",
+  },
+  {
+    title: "Stakeholder Management",
+    copy: "Workmen, unions, contractors, lenders and public authorities, heard before a dispute hardens.",
+  },
+  {
+    title: "ESG & Sustainability Governance",
+    copy: "Environmental, social and governance questions a board is expected to oversee, including the workforce.",
+  },
+  {
+    title: "Strategic Leadership",
+    copy: "Advice that serves the long plan of the enterprise — organisation, people and the decisions a future CHRO is asked to hold.",
+  },
 ] as const;
 
 const ROLES = [
@@ -168,7 +204,7 @@ const FORMATION = [
 ] as const;
 
 const CREDENTIALS = [
-  "Independent Director — IICA Databank, IDDB-NR-202603-088622",
+  "Qualified Independent Director — Indian Institute of Corporate Affairs",
   "Startup Mentor — BHASKAR, Startup India, ID IN-0626-9484JH",
   "UGC-NET — Labour Welfare / Human Resource Management",
   "Certified Factory Labour Welfare Officer",
@@ -230,6 +266,13 @@ const HONOURS: Paper[] = [
 ];
 
 const TRAINING: Paper[] = [
+  {
+    title: "Qualified Independent Director",
+    meta: "Indian Institute of Corporate Affairs · 1 December 2026",
+    detail:
+      "Successfully qualified the Online Proficiency Self-Assessment Test for the Independent Director’s Databank, under the aegis of the Ministry of Corporate Affairs. Registration IDDB-NR-202603-088622. Signed by Gyaneshwar Kumar Singh, DG & CEO, IICA.",
+    file: "/certificates/iica-independent-director-proficiency.pdf",
+  },
   {
     title: "UGC-NET, November 2017",
     meta: "University Grants Commission · eligibility 2 January 2018",
@@ -549,9 +592,8 @@ function HomePage() {
           </h2>
           <p className="mt-6 max-w-xl text-base text-slate">
             Good day. I am an HR business partner with 21 years in industry, more than ten of them in
-            human resources across steel, power and fertilizer. I hold an LL.B., and I am a registered
-            Independent Director with the Indian Institute of Corporate Affairs, registration
-            IDDB-NR-202603-088622.
+            human resources across steel, power and fertilizer. I hold an LL.B., and I am a Qualified
+            Independent Director.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             {CHANNELS.map((channel) => (
@@ -565,7 +607,7 @@ function HomePage() {
         <div className="mx-auto grid max-w-6xl gap-12 px-5 py-14 md:grid-cols-12 md:px-8 md:py-20">
           <div className="md:col-span-4">
             <p className="text-xs font-medium tracking-widest text-slate uppercase">01 — About</p>
-            <h2 className="mt-3 font-serif text-4xl text-navy">Independent director and consultant, rooted in Jamshedpur.</h2>
+            <h2 className="mt-3 font-serif text-4xl text-navy">Qualified Independent Director and consultant, rooted in Jamshedpur.</h2>
           </div>
           <div className="space-y-5 text-base md:col-span-8">
             <p>
@@ -582,9 +624,8 @@ function HomePage() {
             <p>
               I began at Tata Steel, Jamshedpur, in electrical maintenance. Eleven years on the shop floor
               still decide how I listen to workmen, contractors and plant heads. The LL.B. is the legal
-              ground under that work. I am registered as an
-              Independent Director with IICA (IDDB-NR-202603-088622) and a startup mentor on Startup
-              India’s BHASKAR platform (ID IN-0626-9484JH). I am a certified Factory Labour Welfare
+              ground under that work. I am a Qualified Independent Director, and a startup mentor on
+              Startup India’s BHASKAR platform (ID IN-0626-9484JH). I am a certified Factory Labour Welfare
               Officer, UGC-NET qualified in Labour Welfare and Human Resource Management, and pursuing
               XLRI’s programme in Building Future CHROs.
             </p>
@@ -631,7 +672,8 @@ function ExpertisePage() {
           </h1>
           <p className="mt-4 text-base text-slate">
             Talent acquisition, employee relations and HR operations sit at the centre. Around them is
-            the industrial-relations and compliance practice a manufacturing employer actually needs.
+            the industrial-relations, compliance and board-governance practice a manufacturing employer
+            actually needs.
           </p>
         </div>
         <ol className="mt-12 border-t border-slate/25">
@@ -731,7 +773,7 @@ function TrainingPage() {
     <section id="training" className="scroll-mt-28 border-b border-slate/20">
       <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <div className="max-w-2xl">
-          <p className="text-xs font-medium tracking-widest text-slate uppercase">04 — Certification and training</p>
+          <p className="text-xs font-medium tracking-widest text-slate uppercase">04 — Certifications</p>
           <h1 className="mt-3 font-serif text-4xl text-navy md:text-5xl">What has been examined, and taught.</h1>
           <p className="mt-4 text-base text-slate">
             Two UGC-NET qualifications in labour welfare and human resource management, the LL.B. behind
@@ -1100,7 +1142,7 @@ function SiteFooter() {
         <div>
           <p className="font-serif text-2xl">Susheel Kumar</p>
           <p className="mt-1 text-sm text-paper/75">
-            Manager – Human Resources · Independent Director, IDDB-NR-202603-088622
+            Manager – Human Resources · Qualified Independent Director
           </p>
         </div>
         <div className="text-sm text-paper/75">

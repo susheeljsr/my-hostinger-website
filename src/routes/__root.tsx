@@ -6,9 +6,9 @@ import appCss from "../styles.css?url";
 
 const APP_NAME = "Susheel Kumar · Senior HR Professional";
 const DESCRIPTION =
-  "Susheel Kumar is an expert Employee Relations and Industrial Relations Professional based in East India. Serving as a Senior HR Leader, Consultant, and registered Independent Director, pursuing Future CHRO at XLRI, with roots in Jamshedpur. Recognised as a Global HR Icon.";
+  "Susheel Kumar is an expert Employee Relations and Industrial Relations Professional based in East India. Serving as a Senior HR Leader, Consultant, and Qualified Independent Director, pursuing Future CHRO at XLRI, with roots in Jamshedpur. Recognised as a Global HR Icon.";
 const KEYWORDS =
-  "global hr icon, industrial relations professional, East India hr, employee relations expert, independent director, consultant, Jamshedpur, future chro, XLRI, Susheel Kumar HR, Talcher Fertilizers, Tata Steel HR";
+  "global hr icon, industrial relations professional, East India hr, employee relations expert, qualified independent director, independent director, consultant, Jamshedpur, future chro, XLRI, Susheel Kumar HR, Talcher Fertilizers, Tata Steel HR";
 
 export const Route = createRootRoute({
   head: () => ({
