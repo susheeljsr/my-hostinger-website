@@ -6,7 +6,7 @@ import appCss from "../styles.css?url";
 
 const APP_NAME = "Susheel Kumar · Senior HR Professional";
 const DESCRIPTION =
-  "Susheel Kumar is an Independent Director Aspirant and an expert Employee Relations and Industrial Relations Professional based in East India. Senior HR Leader and consultant, registered with the IICA Independent Directors Databank and qualified in its proficiency test — not a board appointment. Pursuing Future CHRO at XLRI, with roots in Jamshedpur. Recognised as a Global HR Icon.";
+  "Susheel Kumar is an Independent Director Aspirant and an expert Employee Relations and Industrial Relations Professional based in East India. Senior HR Leader and consultant, on the IICA Independent Directors Databank and qualified in its proficiency self-assessment. Pursuing Future CHRO at XLRI, with roots in Jamshedpur. Recognised as a Global HR Icon.";
 const KEYWORDS =
   "global hr icon, industrial relations professional, East India hr, employee relations expert, independent director aspirant, board governance, labour governance, qualified independent director, independent director, consultant, Jamshedpur, future chro, XLRI, Susheel Kumar HR, Talcher Fertilizers, Tata Steel HR";
 

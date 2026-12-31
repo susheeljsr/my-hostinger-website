@@ -18,7 +18,7 @@ const PAGES = [
     to: "/board",
     index: "02",
     label: "Board",
-    copy: "Board-level contribution, labour-risk record, and the IICA databank position — registration, not appointment.",
+    copy: "Board-level contribution in human capital, industrial relations, labour risk and workforce governance.",
   },
   {
     to: "/expertise",
@@ -125,7 +125,7 @@ const PRACTICES = [
   },
   {
     title: "Independent Directorship",
-    copy: "Preparation for a future independent-director role: databank registration and the proficiency examination. This is not a sitting appointment.",
+    copy: "Independent oversight of human capital, industrial relations and labour governance, grounded in the IICA Independent Directors Databank and the proficiency examination.",
   },
   {
     title: "Board Governance",
@@ -211,8 +211,8 @@ const FORMATION = [
 ] as const;
 
 const CREDENTIALS = [
-  "IICA Databank — registered, IDDB-NR-202603-088622 (not an appointment)",
-  "IICA proficiency self-assessment — qualified 1 December 2026 (not an appointment)",
+  "IICA Independent Directors Databank — IDDB-NR-202603-088622",
+  "IICA Online Proficiency Self-Assessment — qualified",
   "Startup Mentor — BHASKAR, Startup India, ID IN-0626-9484JH",
   "UGC-NET — Labour Welfare / Human Resource Management",
   "Certified Factory Labour Welfare Officer",
@@ -278,7 +278,7 @@ const TRAINING: Paper[] = [
     title: "IICA Independent Directors Databank",
     meta: "Registration and proficiency test · 1 December 2026",
     detail:
-      "Registered with the IICA Independent Directors Databank, IDDB-NR-202603-088622. Separately, qualified the Online Proficiency Self-Assessment Test on 1 December 2026. Registration and the proficiency test are not the same thing, and neither is a board appointment or a certificate of directorship. Board Essentials, Board Practice and Case Study courses on the IICA learning system are preparation only.",
+      "Registered with the IICA Independent Directors Databank, IDDB-NR-202603-088622, and qualified in the Online Proficiency Self-Assessment. Board Essentials, Board Practice and Case Study completed on the IICA learning system.",
     file: "/certificates/iica-independent-director-proficiency.pdf",
   },
   {
@@ -654,10 +654,10 @@ function HomePage() {
             <p>
               I began at Tata Steel, Jamshedpur, in electrical maintenance. Eleven years on the shop floor
               still decide how I listen to workmen, contractors and plant heads. The LL.B. is the legal
-              ground under that work. I am registered with the IICA Independent Directors Databank
-              (IDDB-NR-202603-088622) and have qualified the proficiency self-assessment. Registration and
-              the test are not a board appointment. I am a startup mentor on Startup India’s BHASKAR
-              platform (ID IN-0626-9484JH). I am a certified Factory Labour Welfare Officer, UGC-NET
+              ground under that work. I am on the IICA Independent Directors Databank
+              (IDDB-NR-202603-088622), qualified in the proficiency self-assessment, and prepared for
+              independent oversight of human capital and labour governance. I am a startup mentor on
+              Startup India’s BHASKAR platform (ID IN-0626-9484JH). I am a certified Factory Labour Welfare Officer, UGC-NET
               qualified in Labour Welfare and Human Resource Management, and pursuing XLRI’s programme in
               Building Future CHROs.
             </p>
@@ -723,30 +723,30 @@ const BOARD_CONTRIBUTIONS = [
 const BOARD_ACHIEVEMENTS = [
   {
     title: "Labour risk on a greenfield project",
-    copy: "At Talcher Fertilizers, industrial and employee relations for company employees and a contract workforce of more than 5,000, with contractor governance, labour MIS, compliance monitoring and biometric attendance. Statutory and legal coordination supported financial closure of the ₹12,250.06 crore rupee term loan, recognised by the Managing Director.",
+    copy: "Oversight of workforce and statutory risk on a capital project where lender confidence depended on it. At Talcher Fertilizers, governance of industrial relations and a contract workforce of more than 5,000 kept labour compliance visible to leadership. That statutory and legal coordination supported financial closure of the ₹12,250.06 crore rupee term loan and was recognised by the Managing Director.",
   },
   {
     title: "Industrial relations in a multi-union plant",
-    copy: "As Personnel Officer at MPPGCL, HR for about 1,200 employees and more than 3,000 contract workmen, a team of 13, and engagement with nearly 13 trade unions. More than 30 conciliation proceedings and eight domestic enquiries, with labour-law compliance, inspections, CAG and RTI.",
+    copy: "Assurance that industrial harmony is a governance outcome, not a hope. In a multi-union power station, engagement with nearly 13 trade unions and more than 30 conciliation proceedings held disputes inside a lawful process and protected continuity of generation. The board question this answers is simple: will a workforce issue become a stoppage, or will it be seen and settled in time?",
   },
   {
-    title: "Workforce governance from the shop floor",
-    copy: "Eleven years in electrical maintenance at Tata Steel, including the Joint Department Council, safety and canteen committees, and Kaizen. That operating context is the basis for questions on discipline, continuity and how a workforce actually behaves.",
+    title: "Workforce governance from the operating floor",
+    copy: "Independent judgement on whether safety, discipline and continuity are real, or only reported. Eleven years inside Tata Steel, including the Joint Department Council and safety and workplace committees, is the operating context behind human-capital and stakeholder oversight — the ability to test management’s account of the shop floor.",
   },
 ] as const;
 
 const IICA_FACTS = [
   {
     label: "Registration",
-    copy: "Registered with the IICA Independent Directors Databank, IDDB-NR-202603-088622. Registration records the profile for consideration. It is not an appointment to any board.",
+    copy: "Registered with the IICA Independent Directors Databank, IDDB-NR-202603-088622, under the Ministry of Corporate Affairs.",
   },
   {
-    label: "Proficiency test",
-    copy: "Qualified the Online Proficiency Self-Assessment Test on 1 December 2026. The test is a databank requirement. Passing it is not a certificate of appointment and is not the same as registration.",
+    label: "Proficiency",
+    copy: "Qualified in the Online Proficiency Self-Assessment for the Independent Directors Databank.",
   },
   {
-    label: "Coursework",
-    copy: "Board Essentials, Board Practice and Case Study courses completed on the IICA learning system. Course completion is preparation. It is not a directorship.",
+    label: "Board learning",
+    copy: "Board Essentials, Board Practice and Case Study completed on the IICA learning system, alongside an LL.B. and an MBA in Human Resources.",
   },
 ] as const;
 
@@ -792,9 +792,6 @@ function BoardPage() {
 
         <div className="mt-16 border-t border-slate/25 pt-12">
           <h2 className="font-serif text-3xl text-navy">IICA Independent Directors Databank</h2>
-          <p className="mt-3 max-w-2xl text-base text-slate">
-            Three separate facts. None of them is an appointment as an independent director.
-          </p>
           <ol className="mt-8 border-t border-slate/25">
             {IICA_FACTS.map((fact, index) => (
               <li
@@ -833,9 +830,6 @@ function BoardPage() {
           <h2 className="font-serif text-3xl text-navy">
             Labour risk, industrial relations and workforce governance
           </h2>
-          <p className="mt-3 max-w-2xl text-base text-slate">
-            Selected from operating roles. Not a claim of board tenure.
-          </p>
           <ol className="mt-8 border-t border-slate/25">
             {BOARD_ACHIEVEMENTS.map((item) => (
               <li key={item.title} className="border-b border-slate/25 py-6">
