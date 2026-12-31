@@ -5,6 +5,7 @@ import { sendEnquiry, type EnquiryInput } from "@/lib/enquiry";
 
 const NAV = [
   { to: "/", label: "Home" },
+  { to: "/board", label: "Board" },
   { to: "/expertise", label: "Expertise" },
   { to: "/experience", label: "Experience" },
   { to: "/training", label: "Certifications" },
@@ -14,32 +15,38 @@ const NAV = [
 
 const PAGES = [
   {
-    to: "/expertise",
+    to: "/board",
     index: "02",
+    label: "Board",
+    copy: "Board-level contribution, labour-risk record, and the IICA databank position — registration, not appointment.",
+  },
+  {
+    to: "/expertise",
+    index: "03",
     label: "Expertise",
     copy: "Talent acquisition, employee relations, industrial relations and HR operations.",
   },
   {
     to: "/experience",
-    index: "03",
+    index: "04",
     label: "Experience",
     copy: "Talcher Fertilizers, MPPGCL and Tata Steel — with the LL.B. and the XLRI path toward a future CHRO.",
   },
   {
     to: "/training",
-    index: "04",
+    index: "05",
     label: "Certifications",
-    copy: "IICA Independent Director proficiency, UGC-NET, labour codes, VVGNLI, XLRI, NPTI and the certificates on file.",
+    copy: "IICA databank registration and proficiency test, UGC-NET, labour codes, VVGNLI, XLRI and NPTI.",
   },
   {
     to: "/recognition",
-    index: "05",
+    index: "06",
     label: "Recognition",
     copy: "Global HR Icon, the Managing Director’s letter, and the MPPGCL प्रशस्ति पत्र.",
   },
   {
     to: "/contact",
-    index: "06",
+    index: "07",
     label: "Contact",
     copy: "A note for a leadership role, a board conversation, or an industrial-relations matter.",
   },
@@ -118,7 +125,7 @@ const PRACTICES = [
   },
   {
     title: "Independent Directorship",
-    copy: "Board service as a Qualified Independent Director, independent of management, after the IICA proficiency examination.",
+    copy: "Preparation for a future independent-director role: databank registration and the proficiency examination. This is not a sitting appointment.",
   },
   {
     title: "Board Governance",
@@ -204,7 +211,8 @@ const FORMATION = [
 ] as const;
 
 const CREDENTIALS = [
-  "Qualified Independent Director — Indian Institute of Corporate Affairs",
+  "IICA Databank — registered, IDDB-NR-202603-088622 (not an appointment)",
+  "IICA proficiency self-assessment — qualified 1 December 2026 (not an appointment)",
   "Startup Mentor — BHASKAR, Startup India, ID IN-0626-9484JH",
   "UGC-NET — Labour Welfare / Human Resource Management",
   "Certified Factory Labour Welfare Officer",
@@ -267,10 +275,10 @@ const HONOURS: Paper[] = [
 
 const TRAINING: Paper[] = [
   {
-    title: "Qualified Independent Director",
-    meta: "Indian Institute of Corporate Affairs · 1 December 2026",
+    title: "IICA Independent Directors Databank",
+    meta: "Registration and proficiency test · 1 December 2026",
     detail:
-      "Successfully qualified the Online Proficiency Self-Assessment Test for the Independent Director’s Databank, under the aegis of the Ministry of Corporate Affairs. Registration IDDB-NR-202603-088622.",
+      "Registered with the IICA Independent Directors Databank, IDDB-NR-202603-088622. Separately, qualified the Online Proficiency Self-Assessment Test on 1 December 2026. Registration and the proficiency test are not the same thing, and neither is a board appointment or a certificate of directorship. Board Essentials, Board Practice and Case Study courses on the IICA learning system are preparation only.",
     file: "/certificates/iica-independent-director-proficiency.pdf",
   },
   {
@@ -587,19 +595,41 @@ function HomePage() {
             Senior HR Professional · Global HR Icon
           </p>
           <h1 className="rise rise-2 mt-4 font-serif text-5xl text-navy md:text-7xl">Susheel Kumar</h1>
-          <h2 className="rise rise-3 mt-4 max-w-xl font-serif text-2xl text-navy italic">
-            Industrial relations professional and employee relations expert
+          <h2 className="rise rise-3 mt-4 max-w-xl font-serif text-2xl text-navy md:text-3xl">
+            Independent Director Aspirant | HR, Industrial Relations & Labour Governance Expert
           </h2>
+          <p className="mt-4 max-w-xl text-sm leading-6 text-slate">
+            Board Governance | Human Capital Strategy | Labour & Regulatory Compliance | Risk
+            Management | Stakeholder Relations
+          </p>
+          <p className="mt-2 max-w-xl text-sm font-medium text-navy">
+            MBA (HR) | LL.B. | IICA Independent Directors Databank | UGC-NET (Labour Welfare & HRM)
+          </p>
           <p className="mt-6 max-w-xl text-base text-slate">
-            Good day. I am an HR business partner with 21 years in industry, more than ten of them in
-            human resources across steel, power and fertilizer. I hold an LL.B., and I am a Qualified
-            Independent Director.
+            Bringing shop-floor experience, industrial relations expertise and legal understanding to
+            strengthen corporate governance, human capital oversight and stakeholder confidence.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
+            <Link
+              to="/contact"
+              className="inline-flex min-h-11 items-center bg-navy px-4 text-sm font-medium text-paper transition-opacity duration-200 hover:opacity-90 active:scale-[0.96]"
+            >
+              Connect for Board Opportunities
+            </Link>
+            <a
+              href="/Susheel-Kumar-Board-Profile.pdf"
+              download
+              className="inline-flex min-h-11 items-center border border-navy px-4 text-sm font-medium text-navy transition-colors duration-200 hover:bg-navy hover:text-paper active:scale-[0.96]"
+            >
+              Download Board Profile
+            </a>
             {CHANNELS.map((channel) => (
               <ChannelButton key={channel.label} {...channel} />
             ))}
           </div>
+          <p className="mt-3 max-w-xl text-xs text-slate">
+            The board profile is a two-page note for governance conversations. It is not an employment CV.
+          </p>
         </div>
       </div>
 
@@ -607,7 +637,7 @@ function HomePage() {
         <div className="mx-auto grid max-w-6xl gap-12 px-5 py-14 md:grid-cols-12 md:px-8 md:py-20">
           <div className="md:col-span-4">
             <p className="text-xs font-medium tracking-widest text-slate uppercase">01 — About</p>
-            <h2 className="mt-3 font-serif text-4xl text-navy">Qualified Independent Director and consultant, rooted in Jamshedpur.</h2>
+            <h2 className="mt-3 font-serif text-4xl text-navy">Independent Director Aspirant and consultant, rooted in Jamshedpur.</h2>
           </div>
           <div className="space-y-5 text-base md:col-span-8">
             <p>
@@ -624,10 +654,12 @@ function HomePage() {
             <p>
               I began at Tata Steel, Jamshedpur, in electrical maintenance. Eleven years on the shop floor
               still decide how I listen to workmen, contractors and plant heads. The LL.B. is the legal
-              ground under that work. I am a Qualified Independent Director, and a startup mentor on
-              Startup India’s BHASKAR platform (ID IN-0626-9484JH). I am a certified Factory Labour Welfare
-              Officer, UGC-NET qualified in Labour Welfare and Human Resource Management, and pursuing
-              XLRI’s programme in Building Future CHROs.
+              ground under that work. I am registered with the IICA Independent Directors Databank
+              (IDDB-NR-202603-088622) and have qualified the proficiency self-assessment. Registration and
+              the test are not a board appointment. I am a startup mentor on Startup India’s BHASKAR
+              platform (ID IN-0626-9484JH). I am a certified Factory Labour Welfare Officer, UGC-NET
+              qualified in Labour Welfare and Human Resource Management, and pursuing XLRI’s programme in
+              Building Future CHROs.
             </p>
           </div>
         </div>
@@ -661,12 +693,170 @@ function HomePage() {
   );
 }
 
+const BOARD_CONTRIBUTIONS = [
+  {
+    title: "Human Capital & Workforce Strategy",
+    copy: "A board-level view of workforce planning, leadership capability, performance management, engagement and organisational effectiveness.",
+  },
+  {
+    title: "Industrial Relations & Social Dialogue",
+    copy: "Multi-union settings, collective engagement, grievance prevention, negotiations and the work of keeping industrial harmony.",
+  },
+  {
+    title: "Labour, Legal & Regulatory Risk",
+    copy: "Employment legislation, statutory compliance, discipline, domestic enquiry, inspections and the point where a workforce issue becomes a legal one.",
+  },
+  {
+    title: "Contractor & Supply-Chain Workforce Governance",
+    copy: "Contractor deployment, statutory records, wages, social security, audits and the risk that sits with a third-party workforce.",
+  },
+  {
+    title: "Ethics, Culture & Stakeholder Confidence",
+    copy: "Welfare, POSH, fair process, natural justice, grievance systems, and engagement with authorities and other stakeholders.",
+  },
+  {
+    title: "Business Continuity & Operational Context",
+    copy: "Plant experience in safety, maintenance, productivity and the workforce risks that can stop operations.",
+  },
+] as const;
+
+const BOARD_ACHIEVEMENTS = [
+  {
+    title: "Labour risk on a greenfield project",
+    copy: "At Talcher Fertilizers, industrial and employee relations for company employees and a contract workforce of more than 5,000, with contractor governance, labour MIS, compliance monitoring and biometric attendance. Statutory and legal coordination supported financial closure of the ₹12,250.06 crore rupee term loan, recognised by the Managing Director.",
+  },
+  {
+    title: "Industrial relations in a multi-union plant",
+    copy: "As Personnel Officer at MPPGCL, HR for about 1,200 employees and more than 3,000 contract workmen, a team of 13, and engagement with nearly 13 trade unions. More than 30 conciliation proceedings and eight domestic enquiries, with labour-law compliance, inspections, CAG and RTI.",
+  },
+  {
+    title: "Workforce governance from the shop floor",
+    copy: "Eleven years in electrical maintenance at Tata Steel, including the Joint Department Council, safety and canteen committees, and Kaizen. That operating context is the basis for questions on discipline, continuity and how a workforce actually behaves.",
+  },
+] as const;
+
+const IICA_FACTS = [
+  {
+    label: "Registration",
+    copy: "Registered with the IICA Independent Directors Databank, IDDB-NR-202603-088622. Registration records the profile for consideration. It is not an appointment to any board.",
+  },
+  {
+    label: "Proficiency test",
+    copy: "Qualified the Online Proficiency Self-Assessment Test on 1 December 2026. The test is a databank requirement. Passing it is not a certificate of appointment and is not the same as registration.",
+  },
+  {
+    label: "Coursework",
+    copy: "Board Essentials, Board Practice and Case Study courses completed on the IICA learning system. Course completion is preparation. It is not a directorship.",
+  },
+] as const;
+
+function BoardActions() {
+  return (
+    <div className="mt-8 flex flex-wrap gap-3">
+      <Link
+        to="/contact"
+        className="inline-flex min-h-11 items-center bg-navy px-4 text-sm font-medium text-paper transition-opacity duration-200 hover:opacity-90 active:scale-[0.96]"
+      >
+        Connect for Board Opportunities
+      </Link>
+      <a
+        href="/Susheel-Kumar-Board-Profile.pdf"
+        download
+        className="inline-flex min-h-11 items-center border border-navy px-4 text-sm font-medium text-navy transition-colors duration-200 hover:bg-navy hover:text-paper active:scale-[0.96]"
+      >
+        Download Board Profile
+      </a>
+    </div>
+  );
+}
+
+function BoardPage() {
+  return (
+    <section id="board" className="scroll-mt-28 border-b border-slate/20">
+      <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
+        <div className="max-w-2xl">
+          <p className="text-xs font-medium tracking-widest text-slate uppercase">02 — Board profile</p>
+          <h1 className="mt-3 font-serif text-4xl text-navy md:text-5xl">
+            Independent Director Aspirant
+          </h1>
+          <p className="mt-4 text-base text-slate">
+            Bringing shop-floor experience, industrial relations expertise and legal understanding to
+            strengthen corporate governance, human capital oversight and stakeholder confidence.
+          </p>
+          <p className="mt-3 text-sm text-slate">
+            This page, and the two-page PDF, are for board and governance conversations. They are separate
+            from an employment CV.
+          </p>
+          <BoardActions />
+        </div>
+
+        <div className="mt-16 border-t border-slate/25 pt-12">
+          <h2 className="font-serif text-3xl text-navy">IICA Independent Directors Databank</h2>
+          <p className="mt-3 max-w-2xl text-base text-slate">
+            Three separate facts. None of them is an appointment as an independent director.
+          </p>
+          <ol className="mt-8 border-t border-slate/25">
+            {IICA_FACTS.map((fact, index) => (
+              <li
+                key={fact.label}
+                className="grid gap-2 border-b border-slate/25 py-6 md:grid-cols-12 md:gap-8"
+              >
+                <span className="font-serif text-sm text-brass md:col-span-1">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h3 className="font-serif text-2xl text-navy md:col-span-4">{fact.label}</h3>
+                <p className="text-base text-slate md:col-span-7">{fact.copy}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        <div className="mt-16">
+          <h2 className="font-serif text-3xl text-navy">Board-Level Contribution Areas</h2>
+          <ol className="mt-8 border-t border-slate/25">
+            {BOARD_CONTRIBUTIONS.map((item, index) => (
+              <li
+                key={item.title}
+                className="grid gap-2 border-b border-slate/25 py-6 md:grid-cols-12 md:gap-8"
+              >
+                <span className="font-serif text-sm text-brass md:col-span-1">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h3 className="font-serif text-2xl text-navy md:col-span-4">{item.title}</h3>
+                <p className="text-base text-slate md:col-span-7">{item.copy}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        <div className="mt-16">
+          <h2 className="font-serif text-3xl text-navy">
+            Labour risk, industrial relations and workforce governance
+          </h2>
+          <p className="mt-3 max-w-2xl text-base text-slate">
+            Selected from operating roles. Not a claim of board tenure.
+          </p>
+          <ol className="mt-8 border-t border-slate/25">
+            {BOARD_ACHIEVEMENTS.map((item) => (
+              <li key={item.title} className="border-b border-slate/25 py-6">
+                <h3 className="font-serif text-2xl text-navy">{item.title}</h3>
+                <p className="mt-2 max-w-3xl text-base text-slate">{item.copy}</p>
+              </li>
+            ))}
+          </ol>
+          <BoardActions />
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function ExpertisePage() {
   return (
     <section id="expertise" className="scroll-mt-28 border-b border-slate/20">
       <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <div className="max-w-2xl">
-          <p className="text-xs font-medium tracking-widest text-slate uppercase">02 — Core HR expertise</p>
+          <p className="text-xs font-medium tracking-widest text-slate uppercase">03 — Core HR expertise</p>
           <h1 className="mt-3 font-serif text-4xl text-navy md:text-5xl">
             East India HR, practised with the workforce.
           </h1>
@@ -701,7 +891,7 @@ function ExperiencePage() {
       <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <div className="max-w-2xl">
           <p className="text-xs font-medium tracking-widest text-slate uppercase">
-            03 — Professional experience
+            04 — Professional experience
           </p>
           <h1 className="mt-3 font-serif text-4xl text-navy md:text-5xl">
             Towards a future CHRO, through XLRI.
@@ -773,7 +963,7 @@ function TrainingPage() {
     <section id="training" className="scroll-mt-28 border-b border-slate/20">
       <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <div className="max-w-2xl">
-          <p className="text-xs font-medium tracking-widest text-slate uppercase">04 — Certifications</p>
+          <p className="text-xs font-medium tracking-widest text-slate uppercase">05 — Certifications</p>
           <h1 className="mt-3 font-serif text-4xl text-navy md:text-5xl">What has been examined, and taught.</h1>
           <p className="mt-4 text-base text-slate">
             Two UGC-NET qualifications in labour welfare and human resource management, the LL.B. behind
@@ -792,7 +982,7 @@ function RecognitionPage() {
     <section id="recognition" className="scroll-mt-28 border-b border-slate/20 bg-surface">
       <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <div className="max-w-2xl">
-          <p className="text-xs font-medium tracking-widest text-slate uppercase">05 — Recognition</p>
+          <p className="text-xs font-medium tracking-widest text-slate uppercase">06 — Recognition</p>
           <h1 className="mt-3 font-serif text-4xl text-navy md:text-5xl">Letters, not claims.</h1>
           <p className="mt-4 text-base text-slate">
             Appreciation from the Managing Director at Talcher Fertilizers, a प्रशस्ति पत्र from MPPGCL
@@ -858,7 +1048,7 @@ function ContactPage() {
     <section id="contact" className="scroll-mt-28">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 md:grid-cols-12 md:px-8 md:py-24">
         <div className="md:col-span-5">
-          <p className="text-xs font-medium tracking-widest text-slate uppercase">06 — Contact</p>
+          <p className="text-xs font-medium tracking-widest text-slate uppercase">07 — Contact</p>
           <h1 className="mt-3 font-serif text-4xl text-navy md:text-5xl">Write, or reach me directly.</h1>
           <p className="mt-4 text-base text-slate">
             For a leadership role, a board conversation, or a matter of labour and industrial relations.
@@ -1142,7 +1332,7 @@ function SiteFooter() {
         <div>
           <p className="font-serif text-2xl">Susheel Kumar</p>
           <p className="mt-1 text-sm text-paper/75">
-            Manager – Human Resources · Qualified Independent Director
+            Manager – Human Resources · Independent Director Aspirant
           </p>
         </div>
         <div className="text-sm text-paper/75">
@@ -1154,4 +1344,4 @@ function SiteFooter() {
   );
 }
 
-export { ContactPage, ExperiencePage, ExpertisePage, HomePage, RecognitionPage, SiteFrame, TrainingPage };
+export { BoardPage, ContactPage, ExperiencePage, ExpertisePage, HomePage, RecognitionPage, SiteFrame, TrainingPage };
